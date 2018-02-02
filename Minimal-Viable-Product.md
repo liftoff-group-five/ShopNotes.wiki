@@ -2,12 +2,15 @@
 
 Our goal is to target the core features that make our application perform its most basic, essential functionality.  As the app evolves, we will make whatever pivots needed to ensure timely delivery of our minimal viable product (MVP).  Only after MVP completion will we explore further feature implementation to enhance the user experience (UX) and behavior of the application.
 
-#### API
+## Minimal App Featureset
+***
+
+### API
 * Geolocation data
-* Send vicinity information 
+* Send vicinity information
 * Json serialization to communicate with backend
 
-#### Frontend
+### Frontend
 * Login
 * Registration
 * Sign-in
@@ -17,12 +20,12 @@ Our goal is to target the core features that make our application perform its mo
 * Cache/sessions to store live geolocation details
 * Business notification popups
 
-#### Backend
+### Backend
 * Session data to identify locations of unregistered shops
 * Backend input validations and modifications prior to database mapping
 * Model data received from frontend to map to database
 
-#### Database
+### Database
 * Include businesses and patrons tables
 * Notices/promotions/deals table
 * Favorited shops table
