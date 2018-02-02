@@ -3,8 +3,6 @@
 Our goal is to target the core features that make our application perform its most basic, essential functionality.  As the app evolves, we will make whatever pivots needed to ensure timely delivery of our minimal viable product (MVP).  Only after MVP completion will we explore further feature implementation to enhance the user experience (UX) and behavior of the application.
 
 ## Minimal App Featureset
-***
-
 ### API
 * Geolocation data
 * Send vicinity information
