@@ -5,10 +5,7 @@ Behold the striking imagery that shall foretell a bold, exciting future not even
 Buckle up.  You simply ***CAN'T*** afford to miss this!  Watch the magic happen.
 
 	
-Screen Shot 2018-02-01 at 6.57.59 PM.png	
-Screen Shot 2018-02-01 at 6.58.12 PM.png	
-Screen Shot 2018-02-01 at 6.58.24 PM.png	
-Screen Shot 2018-02-01 at 6.58.51 PM.png	
+	
 
 ### Wireframe 1:
 ![Wireframe One](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/w1.png)
