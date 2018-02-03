@@ -11,16 +11,19 @@ Screen Shot 2018-02-01 at 6.58.24 PM.png
 Screen Shot 2018-02-01 at 6.58.51 PM.png	
 
 ### Wireframe 1:
-![Wireframe One](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/Screen Shot 2018-02-01 at 6.57.59 PM.png)
+![Wireframe One](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/w1.png)
 
 ### Wireframe 2:
-![Wireframe Two](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/Screen Shot 2018-02-01 at 6.58.12 PM.png)
+![Wireframe Two](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/w2.png)
 
 ### Wireframe 3:
-![Wireframe Three](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/Screen Shot 2018-02-01 at 6.58.24 PM.png)
+![Wireframe Three](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/w3.png)
 
 ### Wireframe 1:
-![Wireframe One](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/Screen Shot 2018-02-01 at 6.58.51 PM.png)
+![Wireframe One](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/w4.png)
+
+### Wireframe 1:
+![Wireframe One](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/w5.png)
 
 ### Wireframe 1:
 ![Wireframe One](https://github.com/liftoff-group-five/cupcakes/blob/master/wireframes/wireframe1.JPG)
