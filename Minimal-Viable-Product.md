@@ -13,7 +13,6 @@ Our goal is to target the core features that make our application perform its mo
 * Registration
 * Sign-in
 * Form validations
-* Display user account data
 * Shop information displayed
 * Cache/sessions to store live geolocation details
 * Business notification popups
