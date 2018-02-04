@@ -19,11 +19,9 @@ Our goal is to target the core features that make our application perform its mo
 * Business notification popups
 
 ### Backend
-* Session data to identify locations of unregistered shops
 * Backend input validations and modifications prior to database mapping
 * Model data received from frontend to map to database
 
 ### Database
 * Include businesses and patrons tables
-* Notices/promotions/deals table
-* Favorited shops table
+* Notices/messages/promotions/deals table
