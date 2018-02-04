@@ -21,6 +21,8 @@ message:array
 
 location:array
 
+address:string
+
 category:string
 ***
 
