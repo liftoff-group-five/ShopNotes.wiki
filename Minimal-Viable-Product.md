@@ -9,9 +9,9 @@ Our goal is to target the core features that make our application perform its mo
 * Json serialization to communicate with backend
 
 ### Frontend
-* Login
-* Registration
-* Form validations
+* Login page
+* Registration page
+* Form validations for login/reg
 * Shop information displayed
 * Cache/sessions to store live geolocation details
 * Business notification popups
