@@ -25,6 +25,7 @@ category:string
 ***
 
 Messages
+
 id: int
 
 name:string
