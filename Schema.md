@@ -10,6 +10,7 @@ location:int
 ***
 
 Shops
+
 id: int
 
 owner:string
