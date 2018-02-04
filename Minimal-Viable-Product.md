@@ -11,7 +11,6 @@ Our goal is to target the core features that make our application perform its mo
 ### Frontend
 * Login
 * Registration
-* Sign-in
 * Form validations
 * Shop information displayed
 * Cache/sessions to store live geolocation details
