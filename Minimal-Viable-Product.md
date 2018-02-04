@@ -18,6 +18,7 @@ Our goal is to target the core features that make our application perform its mo
 
 ### Backend
 * Backend input validations and modifications prior to database mapping
+* Authenticating/verifying login/registration data
 * Model data received from frontend to map to database
 
 ### Database
